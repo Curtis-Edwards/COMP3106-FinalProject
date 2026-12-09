@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b01nm2t8pkps8"]
+
+[ext_resource type="PackedScene" uid="uid://kf5t0ktxvwhn" path="res://scenes/tank/tank.tscn" id="1_3hafx"]
+[ext_resource type="Script" uid="uid://iua2k3c1pgqb" path="res://scenes/tank/player_tank.gd" id="2_o4knk"]
+[ext_resource type="PackedScene" uid="uid://dci7ojocc0ix7" path="res://scenes/missile/player_missile.tscn" id="3_wynk6"]
+
+[node name="PlayerTank" unique_id=441695783 instance=ExtResource("1_3hafx")]
+collision_layer = 1
+collision_mask = 60
+script = ExtResource("2_o4knk")
+missile_scene = ExtResource("3_wynk6")
+
+[node name="TankSprite" parent="." index="1" unique_id=373002267]
+modulate = Color(0, 0.39215687, 1, 1)
+
+[node name="TankWreckage" parent="TankSprite" index="2" unique_id=1414862041]
+modulate = Color(0, 0.39215687, 1, 1)

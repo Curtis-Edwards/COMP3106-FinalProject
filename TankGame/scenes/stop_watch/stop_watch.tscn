@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b0pyrr78ychiq"]
+
+[ext_resource type="Script" uid="uid://dc6muhks2wjl1" path="res://scenes/stop_watch/stop_watch.gd" id="1_yblv1"]
+
+[node name="StopWatch" type="Node" unique_id=1173965040]
+script = ExtResource("1_yblv1")

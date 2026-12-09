@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dhlduu7etdfye"]
+
+[ext_resource type="PackedScene" uid="uid://r7kb2ohnjnlq" path="res://scenes/stages/stage.tscn" id="1_iq25k"]
+
+[node name="Stage01" unique_id=667237982 instance=ExtResource("1_iq25k")]
+
+[node name="PlayerSpawnPoint" parent="." index="2" unique_id=1094170507]
+position = Vector2(240, 540)
+
+[node name="EnemySpawnPoint" parent="." index="3" unique_id=1669537359]
+position = Vector2(1680, 540)

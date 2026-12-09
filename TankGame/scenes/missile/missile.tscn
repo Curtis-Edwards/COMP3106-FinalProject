@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d1t1pln2ubj"]
+
+[ext_resource type="Script" uid="uid://cjurjjfi6m0sn" path="res://scenes/missile/missile.gd" id="1_3t0jd"]
+[ext_resource type="Texture2D" uid="uid://c58it7a6ehon7" path="res://assets/textures/TankGameTexture.png" id="1_wyuj3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvwd6"]
+atlas = ExtResource("1_wyuj3")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iq25k"]
+size = Vector2(44, 44)
+
+[node name="Missile" type="CharacterBody2D" unique_id=1772823353]
+top_level = true
+collision_layer = 10
+collision_mask = 21
+motion_mode = 1
+script = ExtResource("1_3t0jd")
+
+[node name="MissileSprite" type="Sprite2D" parent="." unique_id=425572555]
+z_index = 3
+scale = Vector2(7.5, 7.5)
+texture = SubResource("AtlasTexture_bvwd6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1298789000]
+shape = SubResource("RectangleShape2D_iq25k")

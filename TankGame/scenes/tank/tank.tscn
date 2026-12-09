@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://kf5t0ktxvwhn"]
+
+[ext_resource type="Script" uid="uid://btshx3wwldlbg" path="res://scenes/tank/tank.gd" id="1_x633a"]
+[ext_resource type="PackedScene" uid="uid://d1t1pln2ubj" path="res://scenes/missile/missile.tscn" id="2_0el1g"]
+[ext_resource type="Texture2D" uid="uid://c58it7a6ehon7" path="res://assets/textures/TankGameTexture.png" id="2_x633a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bvwd6"]
+size = Vector2(74, 74)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gpcfw"]
+load_path = "res://.godot/imported/TankGameTexture.png-2b245a7f679a1f908dcd93fb30ac2115.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x633a"]
+atlas = SubResource("CompressedTexture2D_gpcfw")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0el1g"]
+atlas = ExtResource("2_x633a")
+region = Rect2(0, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83kth"]
+atlas = ExtResource("2_x633a")
+region = Rect2(0, 112, 16, 16)
+
+[node name="Tank" type="CharacterBody2D" unique_id=441695783]
+collision_layer = 5
+collision_mask = 63
+motion_mode = 1
+script = ExtResource("1_x633a")
+missile_scene = ExtResource("2_0el1g")
+
+[node name="TankCollision" type="CollisionShape2D" parent="." unique_id=598784891]
+shape = SubResource("RectangleShape2D_bvwd6")
+
+[node name="TankSprite" type="Node2D" parent="." unique_id=373002267]
+
+[node name="TankBody" type="Sprite2D" parent="TankSprite" unique_id=1921595817]
+z_index = 2
+scale = Vector2(7.5, 7.5)
+texture = SubResource("AtlasTexture_x633a")
+
+[node name="TankHead" type="Sprite2D" parent="TankSprite" unique_id=443077283]
+z_index = 4
+scale = Vector2(7.5, 7.5)
+texture = SubResource("AtlasTexture_0el1g")
+
+[node name="TankWreckage" type="Sprite2D" parent="TankSprite" unique_id=1414862041]
+visible = false
+z_index = 1
+scale = Vector2(7.5, 7.5)
+texture = SubResource("AtlasTexture_83kth")
+
+[node name="TankMissiles" type="Node2D" parent="." unique_id=1489552048]
+
+[node name="MissileTimer" type="Timer" parent="." unique_id=2051998699]
+one_shot = true
+
+[node name="MissileReloadBar" type="ProgressBar" parent="." unique_id=837882173]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.5
+offset_top = 43.5
+offset_right = 51.5
+offset_bottom = 70.5
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 1.0

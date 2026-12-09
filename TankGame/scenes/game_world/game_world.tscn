@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bp3gw8imite2a"]
+
+[ext_resource type="Script" uid="uid://k73gkniupiva" path="res://scenes/game_world/game_world.gd" id="1_254f3"]
+[ext_resource type="PackedScene" uid="uid://b01nm2t8pkps8" path="res://scenes/tank/player_tank.tscn" id="3_mjgxe"]
+[ext_resource type="PackedScene" uid="uid://b0pyrr78ychiq" path="res://scenes/stop_watch/stop_watch.tscn" id="4_6sh6l"]
+[ext_resource type="PackedScene" uid="uid://1xjj8sfgyqjf" path="res://scenes/tank/enemy_tank.tscn" id="4_yb5st"]
+[ext_resource type="Script" uid="uid://dbokcrmmjj71o" path="res://scripts/ai/gameplay_statistics.gd" id="5_6sh6l"]
+
+[node name="GameWorld" type="Node2D" unique_id=264685328]
+process_mode = 1
+script = ExtResource("1_254f3")
+
+[node name="CurrentStage" type="Node2D" parent="." unique_id=203763125]
+
+[node name="PlayerTank" parent="." unique_id=441695783 instance=ExtResource("3_mjgxe")]
+
+[node name="EnemyTank" parent="." unique_id=538221796 instance=ExtResource("4_yb5st")]
+
+[node name="StopWatch" parent="." unique_id=1173965040 instance=ExtResource("4_6sh6l")]
+
+[node name="GameplayStatistics" type="Node" parent="." unique_id=316771332]
+script = ExtResource("5_6sh6l")

@@ -1,0 +1,15 @@
+[gd_resource type="Theme" format=3 uid="uid://y40jonxhsqde"]
+
+[ext_resource type="FontFile" uid="uid://bn0wtjq4gy8c0" path="res://assets/font/PressStart2P.ttf" id="1_ndjfm"]
+
+[resource]
+Button/constants/outline_size = 16
+Button/font_sizes/font_size = 32
+Button/fonts/font = ExtResource("1_ndjfm")
+Label/constants/line_spacing = 16
+Label/constants/outline_size = 32
+Label/font_sizes/font_size = 64
+Label/fonts/font = ExtResource("1_ndjfm")
+LineEdit/constants/outline_size = 8
+LineEdit/font_sizes/font_size = 32
+LineEdit/fonts/font = ExtResource("1_ndjfm")

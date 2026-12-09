@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dci7ojocc0ix7"]
+
+[ext_resource type="PackedScene" uid="uid://d1t1pln2ubj" path="res://scenes/missile/missile.tscn" id="1_7q3x5"]
+
+[node name="PlayerMissile" unique_id=1772823353 instance=ExtResource("1_7q3x5")]
+collision_layer = 2
+collision_mask = 20
+
+[node name="MissileSprite" parent="." index="1" unique_id=425572555]
+modulate = Color(0, 0.39215687, 1, 1)
