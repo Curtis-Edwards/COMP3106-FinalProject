@@ -1,6 +1,10 @@
 extends RefCounted
 class_name PlayerBehaviourAnalyzer
+"""
+player_behaviour_analyzer.gd
 
+For analyzing the players movement and shooting behaviour.
+"""
 
 # --------------------------------------------------
 # Configuration

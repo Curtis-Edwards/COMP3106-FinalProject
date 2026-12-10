@@ -1,5 +1,10 @@
 extends RefCounted
 class_name ShootingController
+"""
+movement_controller.gd
+
+For how the AI decides to aim and shoot.
+"""
 
 # --------------------------------------------------
 # Shooting Parameters

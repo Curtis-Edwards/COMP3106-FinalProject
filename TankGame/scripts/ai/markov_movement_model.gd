@@ -1,6 +1,10 @@
 extends RefCounted
 class_name MarkovMovementModel
+"""
+markov_movement_model.gd
 
+Records player movement patterns for future predictions.
+"""
 
 const MOVEMENT_STATES: Array[String] = [
 	"RIGHT",
@@ -141,10 +145,7 @@ func predict_next_direction(current_state: String) -> Vector2:
 
 
 # Predict the probability distribution after multiple transitions.
-func predict_future_distribution(
-	current_state: String,
-	steps: int
-) -> Dictionary:
+func predict_future_distribution(current_state: String, steps: int) -> Dictionary:
 
 	if not transition_counts.has(current_state):
 		return {}
@@ -188,10 +189,7 @@ func predict_future_distribution(
 
 
 # Predict the most likely state after multiple transitions.
-func predict_future_state(
-	current_state: String,
-	steps: int
-) -> String:
+func predict_future_state(current_state: String, steps: int) -> String:
 
 	var probabilities := predict_future_distribution(
 		current_state,
@@ -216,10 +214,7 @@ func predict_future_state(
 
 
 # Calculate the expected movement direction after multiple transitions.
-func predict_future_direction(
-	current_state: String,
-	steps: int
-) -> Vector2:
+func predict_future_direction(current_state: String, steps: int) -> Vector2:
 
 	var probabilities := predict_future_distribution(
 		current_state,
@@ -307,10 +302,7 @@ func predict_expected_displacement(
 	return expected_displacement
 
 # Calculate how concentrated the predicted movement distribution is.
-func get_prediction_confidence(
-	current_state: String,
-	steps: int
-) -> float:
+func get_prediction_confidence(current_state: String, steps: int) -> float:
 
 	var probabilities := predict_future_distribution(
 		current_state,

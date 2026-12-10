@@ -1,5 +1,10 @@
 extends RefCounted
 class_name RoundData
+"""
+round_data.gd
+
+Responsable for round data storage.
+"""
 
 var round_number: int
 var player_score: int

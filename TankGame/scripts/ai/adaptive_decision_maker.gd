@@ -1,6 +1,10 @@
 extends RefCounted
 class_name AdaptiveDecisionMaker
+"""
+adaptive_decision_maker.gd
 
+For deciding which movement and shooting strategy the AI tank should use.
+"""
 
 # --------------------------------------------------
 # Behaviour Definitions
@@ -30,7 +34,7 @@ const INITIAL_ESTIMATE: float = 0.5
 
 # Controls how strongly the learned effectiveness
 # modifies each behaviour's base weight.
-var LEARNING_INFLUENCE: float = 0.0
+var LEARNING_INFLUENCE: float = 1.0
 
 const LEARNING_CONFIDENCE_TRIALS: float = 5.0
 

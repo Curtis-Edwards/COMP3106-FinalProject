@@ -1,12 +1,14 @@
 extends RefCounted
 class_name MovementController
+"""
+movement_controller.gd
 
-
+For how the AI decides to move its tank.
+"""
 
 # --------------------------------------------------
 # Movement Parameters
 # --------------------------------------------------
-#region New Code Region
 
 const TANK_SPEED: float = 400.0
 const TANK_SIZE: float = 74.0
@@ -33,7 +35,7 @@ const MISSILE_COLLISION_DISTANCE: float = (
 
 const MISSILE_DANGER_DISTANCE: float = 220.0
 
-const PREFERRED_DEFENSIVE_DISTANCE: float = 480.0
+const PREFERRED_DEFENSIVE_DISTANCE: float = 1480.0
 
 # Scoring priorities.
 const NAVIGATION_SCORE_WEIGHT: float = 1.5
@@ -42,12 +44,10 @@ const UNPREDICTABILITY_SCORE_WEIGHT: float = 0.25
 
 const BASE_MISSILE_SAFETY_WEIGHT: float = 4.0
 const EVASION_SAFETY_WEIGHT: float = 5.0
-#endregion
 
 # --------------------------------------------------
 # Internal State
 # --------------------------------------------------
-#region New Code Region
 
 var diagnostic_timer: float = 0.0
 
@@ -56,12 +56,11 @@ var random_direction_timer: float = 0.0
 
 var frame_delta: float = 0.016
 
-#endregion
+
 
 # --------------------------------------------------
 # Initialization / Updating
 # --------------------------------------------------
-#region New Code Region
 
 func reset() -> void:
 	random_direction = Vector2.ZERO
@@ -83,12 +82,11 @@ func update(delta: float) -> void:
 
 		random_direction_timer = randf_range(1.5, 3.0)
 
-#endregion
+
 
 # --------------------------------------------------
 # Main Movement Calculation
 # --------------------------------------------------
-#region New Code Region
 
 func get_movement_direction(
 	enemy_position: Vector2,
@@ -166,12 +164,11 @@ func get_movement_direction(
 
 	return best_direction
 
-#endregion
+
 
 # --------------------------------------------------
 # Candidate Generation
 # --------------------------------------------------
-#region New Code Region
 
 func _generate_candidates(
 	navigation_direction: Vector2
@@ -435,12 +432,11 @@ func _evaluate_candidate(
 		"score": score
 	}
 
-#endregion
+
 
 # --------------------------------------------------
 # Missile Safety Evaluation
 # --------------------------------------------------
-#region New Code Region
 
 func _calculate_missile_safety(
 	tank_positions: Array[Vector2],
@@ -804,12 +800,11 @@ func _segment_rect_intersection(
 		"normal": collision_normal
 	}
 
-#endregion
+
 
 # --------------------------------------------------
 # Tank Collision / Passability
 # --------------------------------------------------
-#region New Code Region
 
 func _is_tank_position_passable(
 	position: Vector2,
@@ -836,4 +831,3 @@ func _is_tank_position_passable(
 			return false
 
 	return true
-#endregion

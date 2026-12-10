@@ -1,5 +1,12 @@
 extends Node2D
 class_name GameWorld
+"""
+game_world.gd
+
+Responsable for the core game logic:
+setting up and starting  rounds,
+ending rounds and recording round data,
+"""
 
 @onready var current_stage: Node2D = $CurrentStage
 
@@ -12,6 +19,7 @@ class_name GameWorld
 var player_behaviour_analyzer: PlayerBehaviourAnalyzer = (
 	PlayerBehaviourAnalyzer.new()
 )
+
 
 var stage_list: Array[PackedScene] = [
 	preload("res://scenes/stages/stage_01.tscn"),

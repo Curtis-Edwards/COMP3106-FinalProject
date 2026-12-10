@@ -1,5 +1,10 @@
 extends Node
 class_name GameplayStatistics
+"""
+gameplay_statistics.gd
+
+Responsable for round data collection.
+"""
 
 const SAMPLE_INTERVAL: float = 0.2
 

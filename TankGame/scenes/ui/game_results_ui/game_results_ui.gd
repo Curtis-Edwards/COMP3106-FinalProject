@@ -1,5 +1,10 @@
 extends Control
 class_name GameResultsUI
+"""
+game_results_ui.gd
+
+The script for the GameResultsUI scene.
+"""
 
 @onready var winner_label: Label = $WinnerLabel
 @onready var score_label: Label = $ScoreLabel
@@ -90,7 +95,6 @@ func _on_export_round_data_btn_pressed() -> void:
 		file.store_line(",".join(row.map(func(value): return str(value))))
 
 	file.close()
-
 
 func _on_main_menu_btn_pressed() -> void:
 	GameManager.ui.main_menu_ui.show()

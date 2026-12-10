@@ -1,7 +1,11 @@
 extends CharacterBody2D
 class_name Tank
+"""
+tank.gd
 
-# colision shape is a 74px x 74px square
+Responsable for the tanks physics and logic.
+"""
+
 
 signal shot_fired(tank: Tank, strategy: String)
 signal successful_hit(tank: Tank, strategy: String)

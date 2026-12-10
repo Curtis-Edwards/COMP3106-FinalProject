@@ -1,9 +1,13 @@
 extends Control
 class_name MainMenuUI
+"""
+main_menu_ui.gd
+
+The script for the MainMenuUI scene.
+"""
 
 func _ready() -> void:
 	show()
-
 
 func _on_start_game_easy_btn_pressed() -> void:
 	GameManager.game_world.start_new_game(

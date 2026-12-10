@@ -43,17 +43,17 @@ anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = 60.0
-offset_top = -4.0
-offset_right = -1020.0
-offset_bottom = 120.0
+offset_left = 420.0
+offset_top = -240.0
+offset_right = -420.0
+offset_bottom = -120.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
 mouse_behavior_recursive = 2
 theme_override_colors/font_color = Color(0.5647059, 0.8784314, 0.5372549, 1)
 text = "Start Game
-(Predictive AI - Easy)"
+(Adaptive Learning Off - Easy)"
 
 [node name="StartGameHardBtn" type="Button" parent="." unique_id=103257357]
 layout_mode = 1
@@ -61,17 +61,16 @@ anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = 1020.0
-offset_top = -4.0
-offset_right = -60.0
-offset_bottom = 120.0
+offset_left = 420.0
+offset_right = -420.0
+offset_bottom = 124.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
 mouse_behavior_recursive = 2
 theme_override_colors/font_color = Color(0.88, 0.5368, 0.5368, 1)
 text = "Start Game
-(Adaptive Learning - Hard)"
+(Adaptive Learning On - Hard)"
 
 [node name="QuitBtn" type="Button" parent="." unique_id=1517439379]
 layout_mode = 1
@@ -111,6 +110,25 @@ vertical_alignment = 1
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+
+[node name="Title2" type="Label" parent="." unique_id=513654334]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 420.0
+offset_right = -1140.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 24
+text = "Press \"Esc\" to quit at any time"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="StartGameEasyBtn" to="." method="_on_start_game_easy_btn_pressed"]
 [connection signal="pressed" from="StartGameHardBtn" to="." method="_on_start_game_hard_btn_pressed"]

@@ -1,7 +1,10 @@
 extends CharacterBody2D
 class_name Missile
+"""
+missile.gd
 
-# colision shape is a 44px x 44px square
+Responsable for the missile projectile's physics and logic.
+"""
 
 const MAX_BOUNCE: int = 6
 

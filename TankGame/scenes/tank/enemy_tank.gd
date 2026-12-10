@@ -1,10 +1,16 @@
 extends Tank
 class_name EnemyTank
+"""
+enemy_tank.gd
 
+Responsable for the ai controlled tanks.
+"""
 
 # --------------------------------------------------
 # Navigation Parameters
 # --------------------------------------------------
+
+const TANK_SPEED: float = 400.0
 
 const MIN_DESTINATION_DISTANCE: float = 240.0
 const WAYPOINT_REACH_DISTANCE: float = 10.0
@@ -421,7 +427,7 @@ func calculate_aggression_reward(
 		)
 
 		var maximum_progress: float = (
-			Constants.TANK_SPEED * time_difference
+			TANK_SPEED * time_difference
 		)
 
 		var effectiveness: float = clampf(
@@ -489,7 +495,7 @@ func calculate_defensive_reward(
 		)
 
 		var maximum_progress: float = (
-			Constants.TANK_SPEED * time_difference
+			TANK_SPEED * time_difference
 		)
 
 		var effectiveness: float = clampf(
@@ -547,7 +553,7 @@ func calculate_interception_reward(
 		)
 
 		var maximum_progress: float = (
-			Constants.TANK_SPEED * time_difference
+			TANK_SPEED * time_difference
 		)
 
 		var effectiveness: float = clampf(

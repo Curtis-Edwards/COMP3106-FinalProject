@@ -1,5 +1,11 @@
 extends RefCounted
 class_name Pathfinder
+"""
+path_finder.gd
+
+Uses an A* algorithm to navigate the enviroment.
+"""
+
 
 const STRAIGHT_COST: int = 10
 const DIAGONAL_COST: int = 14

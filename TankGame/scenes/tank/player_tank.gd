@@ -1,6 +1,10 @@
 extends Tank
 class_name PlayerTank
+"""
+player_tank.gd
 
+Responsable for the player controlled tank.
+"""
 
 func get_tank_inputs() -> Array:
 	return [

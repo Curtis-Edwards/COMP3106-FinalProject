@@ -1,6 +1,10 @@
 extends Node
 class_name MainScene
+"""
+main_scene.gd
 
+Responsable for some small utility stuff.
+"""
 
 @export var points_to_win: int = 10
 

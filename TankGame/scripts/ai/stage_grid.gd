@@ -1,5 +1,10 @@
 extends RefCounted
 class_name StageGrid
+"""
+stage_grid.gd
+
+The representaion of the stage environment used in the code.
+"""
 
 enum TileType {
 	OPEN,
